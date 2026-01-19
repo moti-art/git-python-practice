@@ -5,5 +5,5 @@ def greet(name):
     return f"Hello, {name}! The current time is {current_time}."
 
 if __name__ == "__main__":
-    user = "World"
+    user = "World by Main"
     print(greet(user))
